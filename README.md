@@ -17,7 +17,7 @@ All three judges ranked the setups in this order. Their full reasoning is in `ju
 
 | Setup | What it is | Reply |
 |---|---|---|
-| claude.ai | The normal web chat | [`replies/claude-ai.md`](replies/claude-ai.md) chat link https://claude.ai/share/e45ec2af-90cb-4498-b805-8c5afee8fb13 |
+| claude.ai | The normal web chat | [`replies/claude-ai.md`](replies/claude-ai.md) chat link: https://claude.ai/share/e45ec2af-90cb-4498-b805-8c5afee8fb13 |
 | Bare call | Claude Code with its own instructions taken out: `claude -p`, a one-line system prompt, only web search and page fetch | [`replies/bare-call.md`](replies/bare-call.md) |
 | Plain Claude Code | Out of the box: no CLAUDE.md, plugins or settings | [`replies/plain-claude-code.md`](replies/plain-claude-code.md) |
 | My Claude Code | My everyday setup, instructions and all | [`replies/my-claude-code.md`](replies/my-claude-code.md) |
@@ -39,6 +39,7 @@ The replies were stripped of anything naming their setup and labelled A–D. No 
 ```text
 prompt.md                       the prompt
 replies/                        the four replies, unedited
+full-report.md
 runs/
   claude-ai-chat-record.json    the claude.ai chat's full record (model, thinking, searches)
   bare-call.sh                  the command for the bare call
