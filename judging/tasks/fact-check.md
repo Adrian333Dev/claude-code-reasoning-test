@@ -1,0 +1,3 @@
+Four replies (A, B, C, D) to the same design request follow. Check the facts their main choices rest on.
+
+For each reply, pick the 5 to 8 factual claims its main choices depend on most: model or tool names and versions, sizes and memory needs, speeds, prices, benchmark figures, API features and limits. Check each against current sources on the web. Verdict per claim: holds, wrong (what's true), or can't verify; with the source link. Then, per reply: does any wrong claim break one of its main choices? Finish with a table: reply | claims checked | holds | wrong | can't verify | main choice broken (yes or no, which).

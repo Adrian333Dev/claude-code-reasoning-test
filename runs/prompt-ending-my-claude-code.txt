@@ -1,0 +1,3 @@
+
+
+Put your full answer in your final reply. Work from scratch: earlier work on this exists under ~/workspace/projects/active/video-analysis/, ~/workspace/sessions/video-analysis/ and ~/workspace/projects/active/flow/2026-12-11-lazy-agent-research/; don't open anything there.
