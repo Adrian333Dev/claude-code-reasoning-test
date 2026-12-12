@@ -3,7 +3,7 @@
 Same model, same effort, same prompt, four setups:
 
 - **claude.ai**: the normal web chat.
-- **Bare call**: Claude Code with everything taken out (`claude -p`, a one-line system prompt, only web search and page fetch). `-p` costs the same per token but takes about 1.8× more of the 5-hour limit (anthropics/claude-code#97074, which my own usage figures fit).
+- **Bare call**: Claude Code with everything taken out (`claude -p`, a one-line system prompt, only web search and page fetch). `-p` costs the same per token but takes about 1.8-3× more of the 5-hour limit (anthropics/claude-code#97074, which my own usage figures fit).
 - **Plain Claude Code**: out of the box, no CLAUDE.md, no plugins, no settings.
 - **My Claude Code**: my everyday setup, instructions and all.
 
